@@ -1,0 +1,73 @@
+/* ==========================================================================
+   AL MOHEET — Design Tokens
+   Core brand colors are overridden dynamically at runtime from settings.json
+   ========================================================================== */
+
+:root {
+  /* Brand Palette */
+  --color-primary: #0f6e56;
+  --color-secondary: #1d9e75;
+  --color-light: #e1f5ee;
+  --color-mint: #9fe1cb;
+  --color-dark: #085041;
+  --color-bg: #f1efe8;
+  --color-white: #ffffff;
+  --color-error: #c71b27;
+
+  /* Derived Neutrals & Surfaces */
+  --color-bg-alt: #ebe8df;
+  --color-surface: #ffffff;
+  --color-surface-soft: #f7f6f1;
+  --color-ink: #0f241f;
+  --color-ink-muted: #455c55;
+  --color-ink-subtle: #647b74;
+  --color-border: rgba(8, 80, 65, 0.12);
+  --color-border-strong: rgba(8, 80, 65, 0.22);
+  --color-error-bg: rgba(199, 27, 39, 0.08);
+  --color-success-bg: #e1f5ee;
+
+  /* Typography */
+  --font-ar: 'IBM Plex Sans Arabic', 'Alexandria', system-ui, -apple-system, sans-serif;
+  --font-ar-display: 'Alexandria', 'IBM Plex Sans Arabic', system-ui, sans-serif;
+  --font-en: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
+  --font-en-display: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  --font-body: var(--font-ar);
+  --font-display: var(--font-ar-display);
+
+  /* Layout & Spacing */
+  --container-max: 1220px;
+  --container-pad: clamp(1.1rem, 3vw, 2rem);
+  --section-pad-y: clamp(4.25rem, 7vw, 6.75rem);
+  --header-height: 78px;
+
+  /* Radii */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-xl: 28px;
+  --radius-pill: 999px;
+
+  /* Shadows — subtle architectural depth */
+  --shadow-xs: 0 1px 2px rgba(8, 80, 65, 0.05);
+  --shadow-sm: 0 6px 20px -8px rgba(8, 80, 65, 0.1);
+  --shadow-md: 0 16px 38px -14px rgba(8, 80, 65, 0.15);
+  --shadow-lg: 0 28px 64px -22px rgba(8, 80, 65, 0.22);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 180ms var(--ease-out);
+  --transition-base: 280ms var(--ease-out);
+  --transition-slow: 460ms var(--ease-out);
+}
+
+html[dir='rtl'] {
+  --font-body: var(--font-ar);
+  --font-display: var(--font-ar-display);
+}
+
+html[dir='ltr'] {
+  --font-body: var(--font-en);
+  --font-display: var(--font-en-display);
+}

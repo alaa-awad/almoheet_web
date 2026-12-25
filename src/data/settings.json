@@ -1,0 +1,151 @@
+{
+  "brand": {
+    "name": "المحيط | AL MOHEET",
+    "nameAr": "المحيط",
+    "nameEn": "AL MOHEET",
+    "logoUrl": "/images/logo.svg",
+    "logoLightUrl": "/images/logo-light.svg",
+    "logoMarkUrl": "/images/logo-mark.svg",
+    "faviconUrl": "/favicon.ico",
+    "copyrightStartYear": 2025
+  },
+  "defaultLanguage": "ar",
+  "supportedLanguages": [
+    { "code": "ar", "label": "العربية", "shortLabel": "عربي", "dir": "rtl", "locale": "ar_SY" },
+    { "code": "en", "label": "English", "shortLabel": "EN", "dir": "ltr", "locale": "en_US" }
+  ],
+  "colors": {
+    "primary": "#0F6E56",
+    "secondary": "#1D9E75",
+    "light": "#E1F5EE",
+    "mint": "#9FE1CB",
+    "dark": "#085041",
+    "background": "#F1EFE8",
+    "white": "#FFFFFF",
+    "error": "#C71B27"
+  },
+  "contact": {
+    "phone": "0982989976",
+    "phoneHref": "tel:+963982989976",
+    "whatsappNumber": "963982989976",
+    "email": "",
+    "location": {
+      "ar": "",
+      "en": ""
+    },
+    "contactFormEndpoint": ""
+  },
+  "social": [
+    { "id": "facebook", "icon": "facebook", "label": "Facebook", "url": "" },
+    { "id": "instagram", "icon": "instagram", "label": "Instagram", "url": "" },
+    { "id": "linkedin", "icon": "linkedin", "label": "LinkedIn", "url": "" },
+    { "id": "youtube", "icon": "youtube", "label": "YouTube", "url": "" },
+    { "id": "telegram", "icon": "send", "label": "Telegram", "url": "" }
+  ],
+  "images": {
+    "hero": "/images/hero-showcase.svg",
+    "about": "/images/about-showcase.svg",
+    "fallback": "/images/placeholder-cover.svg",
+    "ogImage": "/images/hero-showcase.svg"
+  },
+  "servicesConfig": {
+    "cv-design": {
+      "icon": "file-text",
+      "image": "",
+      "featured": false,
+      "detailsUrl": ""
+    },
+    "social-media-designs": {
+      "icon": "palette",
+      "image": "",
+      "featured": false,
+      "detailsUrl": ""
+    },
+    "computer-formatting": {
+      "icon": "laptop",
+      "image": "",
+      "featured": false,
+      "detailsUrl": ""
+    },
+    "digital-menus": {
+      "icon": "qr-code",
+      "image": "",
+      "featured": true,
+      "detailsUrl": ""
+    },
+    "pdf-menus": {
+      "icon": "book-open",
+      "image": "",
+      "featured": false,
+      "detailsUrl": ""
+    },
+    "company-websites": {
+      "icon": "globe",
+      "image": "",
+      "featured": true,
+      "detailsUrl": ""
+    },
+    "ai-videos": {
+      "icon": "video",
+      "image": "",
+      "featured": true,
+      "detailsUrl": ""
+    }
+  },
+  "projectsConfig": {
+    "fawatiri": {
+      "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.al3la.design.my_bills",
+      "packageId": "com.al3la.design.my_bills",
+      "cover": "/images/project-fawatiri.svg",
+      "screenshots": [],
+      "technologies": ["Flutter", "Android", "Local Database", "Invoice Export"],
+      "accentColor": "#0F6E56"
+    },
+    "talktag": {
+      "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.al3la.design.talk_tag",
+      "packageId": "com.al3la.design.talk_tag",
+      "cover": "/images/project-talktag.svg",
+      "screenshots": [],
+      "technologies": ["Flutter", "Android", "Audio Recording", "Media Storage"],
+      "accentColor": "#1D9E75"
+    },
+    "dont-touch-me": {
+      "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.almoheet.dont_touch_me",
+      "packageId": "com.almoheet.dont_touch_me",
+      "cover": "/images/project-dont-touch-me.svg",
+      "screenshots": [],
+      "technologies": ["Flutter", "Android", "Motion Sensors", "Audio Alerts"],
+      "accentColor": "#085041"
+    }
+  },
+  "statistics": [
+    {
+      "id": "publishedApps",
+      "value": 3,
+      "suffix": "",
+      "icon": "smartphone"
+    },
+    {
+      "id": "availableServices",
+      "value": 7,
+      "suffix": "",
+      "icon": "layers"
+    },
+    {
+      "id": "completedProjects",
+      "value": null,
+      "suffix": "+",
+      "icon": "briefcase"
+    },
+    {
+      "id": "yearsOfExperience",
+      "value": null,
+      "suffix": "+",
+      "icon": "award"
+    }
+  ],
+  "seo": {
+    "siteUrl": "",
+    "twitterCard": "summary_large_image"
+  }
+}

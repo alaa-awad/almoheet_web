@@ -1,0 +1,304 @@
+{
+  "seo": {
+    "title": "AL MOHEET | المحيط — Turning Your Ideas Into Digital Solutions",
+    "description": "AL MOHEET is a technology and creative services brand focused on turning ideas into practical digital solutions for individuals and businesses."
+  },
+  "common": {
+    "brandName": "AL MOHEET",
+    "brandSub": "المحيط",
+    "skipToContent": "Skip to main content",
+    "whatsappButton": "WhatsApp",
+    "whatsappChat": "Chat on WhatsApp",
+    "whatsappPrefill": "Hello, I would like to inquire about AL MOHEET services.",
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu",
+    "switchLanguage": "Switch language",
+    "learnMore": "Details",
+    "requestService": "Request this service",
+    "featuredBadge": "Featured",
+    "close": "Close",
+    "backToProjects": "Back to Projects",
+    "backToHome": "Back to Home",
+    "googlePlay": "Get it on Google Play",
+    "openExternal": "Open external link",
+    "placeholderNotice": "Reserved space for real app screenshots",
+    "imageAltFallback": "Image from AL MOHEET"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "services": "Services",
+    "projects": "Projects",
+    "statistics": "Statistics",
+    "contact": "Contact Us"
+  },
+  "hero": {
+    "eyebrow": "Technology & Creative Services",
+    "headline": "Turning Your Ideas Into Digital Solutions",
+    "description": "We provide technology and creative services that help individuals and businesses grow, improve their digital presence, and stand out.",
+    "primaryCta": "Explore Our Services",
+    "secondaryCta": "Contact Us",
+    "imageAlt": "Visual showcase representing AL MOHEET digital and creative solutions",
+    "floatingBadgeTop": "Published Apps",
+    "floatingBadgeTopSub": "Available on Google Play",
+    "floatingBadgeBottom": "Design & Tech",
+    "floatingBadgeBottomSub": "Built for modern brands",
+    "highlights": [
+      { "id": "apps", "icon": "smartphone", "label": "Android Applications" },
+      { "id": "web", "icon": "globe", "label": "Websites & QR Menus" },
+      { "id": "ai", "icon": "sparkles", "label": "AI Promo Videos" },
+      { "id": "design", "icon": "palette", "label": "Creative Design" }
+    ]
+  },
+  "about": {
+    "eyebrow": "About Us",
+    "title": "Your digital partner for practical technology and creative design",
+    "description": "AL MOHEET is a technology and creative services brand focused on turning ideas into practical digital solutions. We help individuals and businesses improve their work through modern technology and creative design.",
+    "imageAlt": "AL MOHEET technology and creative brand visual",
+    "pillars": [
+      {
+        "id": "vision",
+        "icon": "eye",
+        "title": "Our Vision",
+        "description": "To be a trusted partner for individuals and businesses looking to turn ideas into modern, high-quality digital products and visual experiences."
+      },
+      {
+        "id": "mission",
+        "icon": "target",
+        "title": "Our Mission",
+        "description": "Deliver practical, user-friendly technology and creative services carefully crafted to meet real needs and support business growth."
+      },
+      {
+        "id": "values",
+        "icon": "shield-check",
+        "title": "Our Values",
+        "description": "Commitment to quality, clear communication, practical innovation, attention to detail, and dependable execution on every project."
+      }
+    ]
+  },
+  "services": {
+    "eyebrow": "Our Services",
+    "title": "Practical services tailored for your digital presence",
+    "subtitle": "A focused suite of technology and creative services designed to help you stand out and operate smoothly.",
+    "filterAll": "All Services",
+    "filterFeatured": "Featured",
+    "items": [
+      {
+        "id": "cv-design",
+        "title": "CV Design",
+        "description": "Professional CV design that presents your skills and experience clearly and effectively.",
+        "icon": "file-text",
+        "detailsLabel": "Inquire now"
+      },
+      {
+        "id": "social-media-designs",
+        "title": "Social Media Designs",
+        "description": "Creative social media posts and advertising designs for businesses, stores, and brands.",
+        "icon": "palette",
+        "detailsLabel": "Inquire now"
+      },
+      {
+        "id": "computer-formatting",
+        "title": "Computer Formatting & Software",
+        "description": "Computer and laptop formatting, operating system installation, and essential software setup.",
+        "icon": "laptop",
+        "detailsLabel": "Inquire now"
+      },
+      {
+        "id": "digital-menus",
+        "title": "Digital Restaurant Menus",
+        "description": "Interactive digital restaurant menus with dedicated links and QR codes for easy customer access.",
+        "icon": "qr-code",
+        "featured": true,
+        "detailsLabel": "Inquire now"
+      },
+      {
+        "id": "pdf-menus",
+        "title": "Printable PDF Menus",
+        "description": "Professionally designed PDF menus ready for printing and restaurant use.",
+        "icon": "book-open",
+        "detailsLabel": "Inquire now"
+      },
+      {
+        "id": "company-websites",
+        "title": "Company Profile Websites",
+        "description": "Professional company profile websites that showcase your business, services, and contact information.",
+        "icon": "globe",
+        "featured": true,
+        "detailsLabel": "Inquire now"
+      },
+      {
+        "id": "ai-videos",
+        "title": "AI-Powered Promotional Videos",
+        "description": "Transform product photos into creative AI-powered promotional videos for clothing, restaurants, and commercial products.",
+        "icon": "video",
+        "featured": true,
+        "detailsLabel": "Inquire now"
+      }
+    ]
+  },
+  "projects": {
+    "eyebrow": "Our Work",
+    "title": "Published applications on Google Play",
+    "subtitle": "Explore our live applications built around practical usefulness, clean interfaces, and reliable experiences.",
+    "viewDetails": "Project Details",
+    "techTitle": "Technologies Used",
+    "featuresTitle": "Key Highlights",
+    "screenshotsTitle": "App Screenshots",
+    "screenshotsPlaceholder": "Real application screenshots will be added here soon.",
+    "packageLabel": "Package ID",
+    "categoryLabel": "Category",
+    "projectNotFoundTitle": "Project Not Found",
+    "projectNotFoundDescription": "Sorry, we could not find the requested project.",
+    "items": [
+      {
+        "id": "fawatiri",
+        "name": "Fawatiri | فواتيري",
+        "category": "Accounting & Business Management",
+        "shortDescription": "A practical accounting application for small businesses and independent merchants. Manage customers, payments, balances, invoices, and business records.",
+        "fullDescription": "Fawatiri is a practical accounting application built for small businesses and independent merchants to simplify daily record keeping. Organize customers, record payments, track balances and debts, share invoice details, and export or import your business data easily.",
+        "coverAlt": "Fawatiri application cover artwork by AL MOHEET",
+        "features": [
+          "Organized customer profiles and account records",
+          "Payment logging with clear balance and debt tracking",
+          "Quick sharing of invoice details with customers",
+          "Data export and import for reliable backups"
+        ]
+      },
+      {
+        "id": "talktag",
+        "name": "TalkTag",
+        "category": "Photo & Voice Memory",
+        "shortDescription": "A photo and voice memory application designed to help users preserve and organize meaningful moments.",
+        "fullDescription": "TalkTag brings photos and voice together so you can preserve meaningful moments with the stories behind them. Attach voice recordings directly to images and keep personal memories organized for easy playback anytime.",
+        "coverAlt": "TalkTag application cover artwork by AL MOHEET",
+        "features": [
+          "Attach voice recordings directly to photos",
+          "Easy and structured memory organization",
+          "Clean, intuitive experience for everyday use",
+          "Keep stories and context tied to every image"
+        ]
+      },
+      {
+        "id": "dont-touch-me",
+        "name": "Don't Touch Me! | لا تلمسني",
+        "category": "Utility & Entertainment",
+        "shortDescription": "A fun utility app that helps users avoid touching their phones during a selected period, with audio alerts when movement is detected.",
+        "fullDescription": "Don't Touch Me! is a fun and useful utility app that alerts you with sound whenever your phone is moved or touched during a time period you select. Great for focus sessions or discouraging unwanted phone handling.",
+        "coverAlt": "Don't Touch Me! application cover artwork by AL MOHEET",
+        "features": [
+          "Selectable protection period tailored to your needs",
+          "Audio alerts triggered when movement is detected",
+          "Simple, fast, and lightweight interface",
+          "Useful for focus time or preventing unwanted touches"
+        ]
+      }
+    ]
+  },
+  "statistics": {
+    "eyebrow": "AL MOHEET in Numbers",
+    "title": "Real, verifiable figures from our work",
+    "subtitle": "We only display verified numbers. Every statistic can be edited or hidden directly from settings.json.",
+    "labels": {
+      "publishedApps": "Published Applications",
+      "availableServices": "Available Services",
+      "completedProjects": "Completed Projects",
+      "yearsOfExperience": "Years of Experience"
+    }
+  },
+  "whyChooseUs": {
+    "eyebrow": "Why Choose Us",
+    "title": "Built around clarity, craft, and reliability",
+    "subtitle": "We focus on the fundamentals that make every digital product and design genuinely valuable.",
+    "items": [
+      {
+        "id": "modern-tech",
+        "icon": "cpu",
+        "title": "Modern Technology",
+        "description": "We leverage current tools, mobile platforms, and AI workflows to deliver forward-looking results."
+      },
+      {
+        "id": "creative-solutions",
+        "icon": "lightbulb",
+        "title": "Creative Solutions",
+        "description": "We transform everyday ideas into distinctive digital products and visual assets tailored to your brand."
+      },
+      {
+        "id": "practical-services",
+        "icon": "wrench",
+        "title": "Practical Services",
+        "description": "Every service and application we build solves a real need and saves meaningful time and effort."
+      },
+      {
+        "id": "user-friendly",
+        "icon": "mouse-pointer-click",
+        "title": "User-Friendly Designs",
+        "description": "We balance visual polish with simplicity so your audience can navigate and act effortlessly."
+      },
+      {
+        "id": "quality",
+        "icon": "badge-check",
+        "title": "Commitment to Quality",
+        "description": "We care deeply about precision, structure, and final review so every deliverable feels professional."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contact Us",
+    "title": "Have an idea or project? Let's talk",
+    "subtitle": "Reach out directly by phone or WhatsApp, or prepare your inquiry using the form below.",
+    "infoTitle": "Direct Contact Details",
+    "phoneLabel": "Phone",
+    "whatsappLabel": "WhatsApp",
+    "whatsappCta": "Start a WhatsApp Conversation",
+    "emailLabel": "Email",
+    "locationLabel": "Location",
+    "availabilityNote": "WhatsApp is the fastest way to get a response.",
+    "form": {
+      "title": "Prepare Your Inquiry",
+      "subtitle": "Fill out the fields below and we will validate your details and open a ready-to-send WhatsApp message.",
+      "nameLabel": "Full Name",
+      "namePlaceholder": "Enter your name",
+      "emailLabel": "Email Address",
+      "emailPlaceholder": "name@example.com",
+      "phoneLabel": "Phone Number",
+      "phonePlaceholder": "09XXXXXXXX",
+      "serviceLabel": "Service of Interest",
+      "servicePlaceholder": "Select a service",
+      "serviceOther": "General Inquiry / Custom Project",
+      "messageLabel": "Message",
+      "messagePlaceholder": "Briefly describe your idea or the service you need...",
+      "submitEndpoint": "Send Message",
+      "submitWhatsapp": "Send Inquiry via WhatsApp",
+      "noBackendNotice": "No backend email endpoint is configured yet. Submitting this form will open WhatsApp with your validated details ready to send.",
+      "sending": "Sending...",
+      "successEndpoint": "Your message has been sent successfully. We will get back to you soon.",
+      "successWhatsapp": "Your inquiry is ready in WhatsApp. If it did not open automatically, use the direct button below.",
+      "errorEndpoint": "Something went wrong while sending your message. Please try sending it via WhatsApp instead.",
+      "whatsappMessageHeader": "Hello, I would like to inquire about AL MOHEET services.",
+      "whatsappFieldName": "Name",
+      "whatsappFieldEmail": "Email",
+      "whatsappFieldPhone": "Phone",
+      "whatsappFieldService": "Service",
+      "whatsappFieldMessage": "Message",
+      "errors": {
+        "nameRequired": "Please enter your full name.",
+        "nameShort": "Name must be at least 2 characters long.",
+        "emailInvalid": "Please enter a valid email address.",
+        "phoneRequired": "Please enter a phone number.",
+        "phoneInvalid": "Please enter a valid phone number.",
+        "serviceRequired": "Please select a service of interest.",
+        "messageRequired": "Please enter your message.",
+        "messageShort": "Please write a slightly longer message (at least 10 characters)."
+      }
+    }
+  },
+  "footer": {
+    "description": "AL MOHEET is a technology and creative services brand turning ideas into practical, modern digital solutions.",
+    "quickLinksTitle": "Quick Links",
+    "servicesTitle": "Services",
+    "contactTitle": "Contact",
+    "socialTitle": "Connect",
+    "copyright": "All rights reserved to"
+  }
+}
